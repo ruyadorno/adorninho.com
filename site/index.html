@@ -1,15 +1,152 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <title>Adorninho's Escape</title>
-    <link rel="canonical" href="https://ruyadorno.com/fuga-de-adorninho/">
-    <script>
-      location.replace('https://ruyadorno.com/fuga-de-adorninho/' + location.search + location.hash);
-    </script>
-    <meta http-equiv="refresh" content="0; url=https://ruyadorno.com/fuga-de-adorninho/">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Adorninho.com: the home of Adorninho and his games</title>
+    <meta name="description" content="The home of Adorninho and his games. New: Adorninho's Escape, a free three-button runner that plays in any browser, with nothing to install and no account required." />
+    <meta name="theme-color" content="#4aa9ec" />
+    <link rel="canonical" href="https://adorninho.com/" />
+    <link rel="icon" type="image/png" href="img/favicon.png" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-title" content="Adorninho" />
+    <!-- What a link to this page shows in a chat or a feed. These addresses have to be whole ones. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Adorninho.com" />
+    <meta property="og:title" content="Adorninho.com: the home of Adorninho and his games" />
+    <meta property="og:description" content="New: Adorninho's Escape. He quits the office and runs all the way to the beach. Play free in your browser." />
+    <meta property="og:url" content="https://adorninho.com/" />
+    <meta property="og:image" content="https://adorninho.com/img/share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The Adorninho.com logo: Adorninho coming up behind his name in front of a rising sun. Play free in your browser." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Adorninho.com: the home of Adorninho and his games" />
+    <meta name="twitter:description" content="New: Adorninho's Escape. He quits the office and runs all the way to the beach. Play free in your browser." />
+    <meta name="twitter:image" content="https://adorninho.com/img/share.jpg" />
+    <meta name="twitter:image:alt" content="The Adorninho.com logo: Adorninho coming up behind his name in front of a rising sun. Play free in your browser." />
+    <link rel="preload" href="fonts/fredoka-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/site.css" />
+    <script src="js/counter.js" defer></script>
   </head>
   <body>
-    <a href="https://ruyadorno.com/fuga-de-adorninho/">Adorninho's Escape</a>
+    <header class="banner">
+      <h1><img src="img/adorninho-logo.webp" width="1080" height="472" alt="Adorninho.com" /></h1>
+      <p>The home of Adorninho and his games</p>
+    </header>
+
+    <main>
+      <section class="panel red">
+        <h2>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z" /></svg>
+          New game: Adorninho's Escape
+        </h2>
+        <div class="body game">
+          <img class="shot" src="img/key-art.png" width="1200" height="630" alt="Adorninho running through the city, over the road, through the forest and along the beach." />
+          <div class="pitch">
+            <p class="headline">Today is the day Adorninho quits the office and runs all the way to the beach.</p>
+            <p>A free runner played with three buttons, starting in the big city and ending on the sand. It runs in any browser, on a phone or at a desk, with nothing to install and no account required.</p>
+            <ul class="chips">
+              <li><b>12</b> phases</li>
+              <li><b>4</b> bosses</li>
+              <li><b>20</b> stickers</li>
+            </ul>
+            <a class="play" href="https://ruyadorno.com/fuga-de-adorninho/" data-count="play-top">PLAY NOW</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel green">
+        <h2>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" /></svg>
+          The way to the beach
+        </h2>
+        <div class="body">
+          <ol class="places">
+            <li>
+              <img class="shot" src="img/place-city.png" width="480" height="480" loading="lazy" alt="Adorninho on an avenue of the big city, in shirt and tie." />
+              <h3><span>1.</span> The city</h3>
+              <p>Out of the office and down the avenue, with the boss after him in a helicopter.</p>
+            </li>
+            <li>
+              <img class="shot" src="img/place-road.png" width="480" height="480" loading="lazy" alt="Adorninho on the roof of a lorry on the motorway." />
+              <h3><span>2.</span> The road</h3>
+              <p>A night of traffic and a convoy at dawn, crossed from roof to roof.</p>
+            </li>
+            <li>
+              <img class="shot" src="img/place-forest.png" width="480" height="480" loading="lazy" alt="Adorninho on a log over a river in the forest." />
+              <h3><span>3.</span> The forest</h3>
+              <p>Rivers taken a log at a time, and a jaguar who is in no hurry.</p>
+            </li>
+            <li>
+              <img class="shot" src="img/place-beach.png" width="480" height="480" loading="lazy" alt="Adorninho running on the sand by the sea." />
+              <h3><span>4.</span> The beach</h3>
+              <p>High tide, hot sand and one last excavator between him and the waves.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <div class="pair">
+        <section class="panel indigo">
+          <h2>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="7" width="19" height="10.5" rx="5.2" /><path d="M7.5 10.3v4M5.5 12.3h4" stroke="#3f4ba6" stroke-width="1.8" stroke-linecap="round" /><circle cx="16.6" cy="12.3" r="1.5" fill="#3f4ba6" /></svg>
+            Three buttons
+          </h2>
+          <div class="body stack">
+            <ul class="controls">
+              <li>
+                <span class="chunk duck"><svg viewBox="-70 -55 140 110" aria-hidden="true"><path d="M-40 -20 L0 20 L40 -20" /></svg></span>
+                Duck
+                <kbd>A</kbd>
+              </li>
+              <li>
+                <span class="chunk sprint"><svg viewBox="-70 -55 140 110" aria-hidden="true"><path d="M-44.8 -40 L-4.8 0 L-44.8 40 M4.8 -40 L44.8 0 L4.8 40" /></svg></span>
+                Sprint
+                <kbd>S</kbd>
+              </li>
+              <li>
+                <span class="chunk jump"><svg viewBox="-70 -55 140 110" aria-hidden="true"><path d="M-40 20 L0 -20 L40 20" /></svg></span>
+                Jump
+                <kbd>D</kbd>
+              </li>
+            </ul>
+            <p>Thumbs on a phone, three keys at a desk. Each one is simple, and the game is in pressing them together.</p>
+          </div>
+        </section>
+
+        <section class="panel orange">
+          <h2>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5C5 15.6 2.8 12.3 2.8 9.1 2.8 6.4 4.9 4.4 7.4 4.4c1.8 0 3.5 1 4.6 2.6C13.1 5.4 14.8 4.4 16.6 4.4c2.5 0 4.6 2 4.6 4.7 0 3.2-2.2 6.5-9.2 11.4z" /></svg>
+            A sticker album
+          </h2>
+          <div class="body stack">
+            <ul class="stickers" aria-hidden="true">
+              <li><img src="img/sticker-today.png" width="152" height="152" loading="lazy" alt="" /></li>
+              <li><img src="img/sticker-kitty.png" width="152" height="152" loading="lazy" alt="" /></li>
+              <li><img src="img/sticker-cafe.png" width="152" height="152" loading="lazy" alt="" /></li>
+              <li><img src="img/sticker-first.png" width="152" height="152" loading="lazy" alt="" /></li>
+            </ul>
+            <p>Twenty stickers to earn on the way, a few of them secret, and each one with a page of its own to send to a friend.</p>
+          </div>
+        </section>
+      </div>
+
+      <section class="panel beach" aria-label="Play Adorninho's Escape">
+        <p>The beach is that way.</p>
+        <a class="play" href="https://ruyadorno.com/fuga-de-adorninho/" data-count="play-beach">PLAY FREE</a>
+      </section>
+    </main>
+
+    <footer>
+      <img src="img/adorninho-logo-small.webp" width="640" height="181" loading="lazy" alt="Adorninho" />
+      <nav aria-label="Links">
+        <a href="https://ruyadorno.com/fuga-de-adorninho/">Adorninho's Escape</a>
+        <a href="https://ruyadorno.com/">ruyadorno.com</a>
+      </nav>
+    </footer>
   </body>
 </html>

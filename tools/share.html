@@ -1,0 +1,41 @@
+<!doctype html>
+<!-- The picture a link to adorninho.com shows in a chat or a feed, 1200 by 630. tools/share.cjs photographs it. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../site/css/site.css" />
+    <style>
+      html,
+      body {
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+      }
+      .banner {
+        justify-content: center;
+        gap: 14px;
+        height: 630px;
+        padding: 0;
+        border: 0;
+        background:
+          radial-gradient(ellipse 60% 90% at 50% 50%, rgba(255, 255, 255, 0.32), rgba(255, 255, 255, 0) 70%),
+          repeating-conic-gradient(from -5deg at 50% 52%, #56b4f0 0 9deg, #3f9fe6 9deg 18deg);
+      }
+      .banner img {
+        width: 900px;
+        max-width: none;
+      }
+      .banner p {
+        margin-top: -44px;
+        padding: 10px 30px;
+        font-size: 34px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="banner">
+      <img src="LOGO" alt="" />
+      <p>Play free in your browser</p>
+    </div>
+  </body>
+</html>

@@ -1,15 +1,53 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <title>Adorninho's Escape</title>
-    <link rel="canonical" href="https://ruyadorno.com/fuga-de-adorninho/">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Nothing here | Adorninho.com</title>
+    <!--
+      GitHub Pages shows this page at every address the site does not have. Anything below
+      /fuga-de-adorninho is the game's, so it goes to the same place at ruyadorno.com (a sticker's
+      page, for one) with its ?tags and #mark. Addresses on this page start with a slash, because
+      it can be shown at any depth.
+    -->
     <script>
-      location.replace('https://ruyadorno.com/fuga-de-adorninho/' + location.search + location.hash);
+      (function () {
+        var rest = /^\/fuga-de-adorninho(\/.*)?$/i.exec(location.pathname);
+        if (rest) location.replace('https://ruyadorno.com/fuga-de-adorninho' + (rest[1] || '/') + location.search + location.hash);
+      })();
     </script>
-    <meta http-equiv="refresh" content="0; url=https://ruyadorno.com/fuga-de-adorninho/">
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#4aa9ec" />
+    <link rel="icon" type="image/png" href="/img/favicon.png" />
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/css/site.css" />
   </head>
   <body>
-    <a href="https://ruyadorno.com/fuga-de-adorninho/">Adorninho's Escape</a>
+    <header class="banner">
+      <a href="/"><img src="/img/adorninho-logo.webp" width="1080" height="472" alt="Adorninho.com" /></a>
+      <p>The home of Adorninho and his games</p>
+    </header>
+
+    <main>
+      <section class="panel red">
+        <h1>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6L2.5 9.5l6.6-.8z" /></svg>
+          Nothing at this address
+        </h1>
+        <div class="body lost">
+          <p>He must have run past it. The game is this way, and the rest is on the <a href="/">first page</a>.</p>
+          <a class="play" href="https://ruyadorno.com/fuga-de-adorninho/">PLAY NOW</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <img src="/img/adorninho-logo-small.webp" width="640" height="181" alt="Adorninho" />
+      <nav aria-label="Links">
+        <a href="/">Adorninho.com</a>
+        <a href="https://ruyadorno.com/fuga-de-adorninho/">Adorninho's Escape</a>
+        <a href="https://ruyadorno.com/">ruyadorno.com</a>
+      </nav>
+    </footer>
   </body>
 </html>

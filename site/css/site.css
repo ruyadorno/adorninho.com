@@ -1,0 +1,517 @@
+/*
+ * adorninho.com: a light, colourful page after the 2008 site, in the colours of the logo.
+ * Panels and buttons take the logo's dark outline and its hard shadow.
+ */
+@font-face {
+  font-family: 'Fredoka';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/fredoka-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Fredoka';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../fonts/fredoka-latin-600-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Fredoka';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../fonts/fredoka-latin-700-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Shrikhand';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/shrikhand-latin-400-normal.woff2') format('woff2');
+}
+
+:root {
+  --ink: #181038; /* the logo's outline */
+  --soft: #4b4463;
+  --paper: #fffdf5;
+  --red: #c9281f;
+  --yellow: #ffc41f; /* the logo's .COM pill */
+  --shadow: rgba(24, 16, 56, 0.16);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Fredoka', system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+p {
+  margin: 0;
+  color: var(--soft);
+}
+
+a {
+  color: #b3231c;
+}
+a:hover {
+  color: var(--ink);
+}
+a:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ---------- the banner ---------- */
+
+.banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: calc(30px + env(safe-area-inset-top, 0px)) 20px 34px;
+  border-bottom: 4px solid var(--ink);
+  background:
+    radial-gradient(ellipse 60% 90% at 50% 55%, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0) 70%),
+    repeating-conic-gradient(from -5deg at 50% 60%, #56b4f0 0 9deg, #3f9fe6 9deg 18deg),
+    #4aa9ec;
+}
+.banner h1,
+.banner > a {
+  display: block;
+  width: 100%;
+  max-width: 540px;
+  margin: 0;
+}
+.banner img {
+  width: 100%;
+}
+.banner p {
+  padding: 6px 18px;
+  border-radius: 999px;
+  background: rgba(24, 16, 56, 0.82);
+  color: #fff8e6;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+}
+
+/* ---------- the page ---------- */
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 36px 20px 44px;
+}
+
+.pair {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 36px 32px;
+}
+.pair > .panel:first-child {
+  flex: 1 1 380px;
+}
+.pair > .panel:last-child {
+  flex: 1 1 320px;
+}
+
+/* ---------- panels: a coloured bar over a pale body ---------- */
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 3px solid var(--ink);
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 5px 6px 0 var(--shadow);
+}
+.panel h2,
+.panel h1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 12px 20px;
+  border-bottom: 3px solid var(--ink);
+  border-radius: 14px 14px 0 0;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-shadow: 0 2px 0 rgba(24, 16, 56, 0.35);
+}
+.panel h2 svg,
+.panel h1 svg {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  fill: currentColor;
+}
+.panel .body {
+  flex: 1 1 auto;
+  padding: clamp(16px, 4%, 24px);
+  border-radius: 0 0 13px 13px;
+}
+
+.panel.red h2,
+.panel.red h1 {
+  background: linear-gradient(#e23a30, #c9281f);
+}
+.panel.red .body {
+  background: #fff0e2;
+}
+.panel.green h2 {
+  background: linear-gradient(#55a534, #3d8a28);
+}
+.panel.green .body {
+  background: #eff8df;
+}
+.panel.indigo h2 {
+  background: linear-gradient(#5564c8, #3f4ba6);
+}
+.panel.indigo .body {
+  background: #eceefb;
+}
+.panel.orange h2 {
+  background: linear-gradient(#f08a1c, #d9730b);
+}
+.panel.orange .body {
+  background: #fff3d6;
+}
+
+.shot {
+  border: 3px solid var(--ink);
+  border-radius: 12px;
+  background: #cfe8ff;
+}
+
+/* ---------- the new game ---------- */
+
+.game {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 28px 36px;
+}
+.game .shot {
+  flex: 1 1 460px;
+  min-width: 0;
+  width: 100%;
+}
+.game .pitch {
+  display: flex;
+  flex: 1 1 300px;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+.game .pitch .headline {
+  color: var(--ink);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+.game .pitch p {
+  font-size: 18px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.chips li {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 5px 12px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: #fff;
+  font-size: 15px;
+}
+.chips b {
+  font-size: 18px;
+}
+
+/* The play button is the logo's .COM pill, grown up. */
+.play {
+  display: grid;
+  place-items: center;
+  min-height: 68px;
+  padding: 10px 28px;
+  border: 4px solid var(--ink);
+  border-radius: 999px;
+  background: linear-gradient(#ffd54a, #ffbe0d);
+  box-shadow:
+    inset 0 4px 0 rgba(255, 255, 255, 0.5),
+    0 6px 0 var(--ink);
+  color: var(--ink);
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-align: center;
+  text-decoration: none;
+}
+.play:hover {
+  background: linear-gradient(#ffe072, #ffc928);
+  color: var(--ink);
+}
+.play:active {
+  transform: translateY(4px);
+  box-shadow:
+    inset 0 4px 0 rgba(255, 255, 255, 0.5),
+    0 2px 0 var(--ink);
+}
+.play:focus-visible {
+  outline: 4px solid #fff;
+  outline-offset: 0;
+  border-radius: 999px;
+  box-shadow:
+    0 0 0 8px var(--ink),
+    0 6px 0 8px var(--ink);
+}
+.game .play {
+  margin-top: 4px;
+}
+
+/* ---------- the four places ---------- */
+
+.places {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 26px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.places li {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.places .shot {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  image-rendering: pixelated;
+}
+.places h3 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.places h3 span {
+  color: #2f7d1f;
+}
+.places p {
+  font-size: 16px;
+}
+
+/* ---------- the three buttons ---------- */
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.controls {
+  display: flex;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.controls li {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+.chunk {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 92px;
+  border: 3px solid var(--ink);
+  border-radius: 18px;
+  box-shadow:
+    inset 0 5px 0 rgba(255, 255, 255, 0.35),
+    inset 0 -6px 0 rgba(24, 16, 56, 0.18),
+    0 5px 0 var(--ink);
+  color: #fff;
+}
+.chunk svg {
+  width: 56px;
+  height: 44px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 16;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.chunk.duck {
+  background: #3a7be0;
+}
+.chunk.sprint {
+  background: var(--yellow);
+  color: var(--ink);
+}
+.chunk.jump {
+  background: #35b24c;
+}
+kbd {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  height: 38px;
+  padding: 0 10px;
+  border: 2px solid var(--ink);
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 3px 0 var(--ink);
+  font: inherit;
+  font-size: 17px;
+}
+
+/* ---------- the sticker album ---------- */
+
+.stickers {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  min-height: 84px;
+  margin: 0;
+  padding: 0 0 0 4px;
+  list-style: none;
+}
+.stickers img {
+  width: 64px;
+  height: 64px;
+  image-rendering: pixelated;
+  filter: drop-shadow(3px 4px 0 rgba(24, 16, 56, 0.28));
+}
+.stickers li:nth-child(1) img {
+  transform: rotate(-6deg);
+}
+.stickers li:nth-child(2) img {
+  transform: rotate(4deg);
+}
+.stickers li:nth-child(3) img {
+  transform: rotate(-3deg);
+}
+.stickers li:nth-child(4) img {
+  transform: rotate(6deg);
+}
+
+/* ---------- the beach at the foot of the page ---------- */
+
+.beach {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  overflow: hidden;
+  padding: 30px 20px 250px;
+  /* The strip is the game's own size, doubled pixel for pixel; the sky above it is its top colour. */
+  background: #2d87e8 url('../img/beach.png') 50% 100% / auto 372px repeat-x;
+  image-rendering: pixelated;
+  text-align: center;
+}
+.beach p,
+.beach .play {
+  image-rendering: auto;
+}
+.beach p {
+  color: #fff8e6;
+  font-family: 'Shrikhand', 'Fredoka', sans-serif;
+  font-size: 34px;
+  font-style: italic;
+  line-height: 1.15;
+  text-shadow:
+    0 3px 0 var(--ink),
+    0 0 12px rgba(24, 16, 56, 0.35);
+  text-wrap: balance;
+}
+.beach .play {
+  width: 100%;
+  max-width: 380px;
+}
+
+/* ---------- the foot ---------- */
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 0 20px calc(40px + env(safe-area-inset-bottom, 0px));
+}
+footer img {
+  width: 200px;
+}
+footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 22px;
+  font-size: 16px;
+}
+
+/* ---------- a page that is not there ---------- */
+
+.lost {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+}
+.lost p {
+  font-size: 18px;
+}
+.lost .play {
+  width: 100%;
+  max-width: 380px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .play:active {
+    transform: none;
+  }
+}
