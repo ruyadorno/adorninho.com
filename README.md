@@ -19,8 +19,9 @@ stickers are kept, and this page only links to it.
 - `site/img/share.jpg` is the picture a link to the site shows in a chat or a feed (1200 by 630), and
   the tags that name it are at the top of `site/index.html`. `site/manifest.webmanifest` and the icons
   beside it give a home screen the site's name and picture.
-- `site/js/counter.js` is the visit counter, as in the game: one request to a GoatCounter address, no
-  cookie, nothing about who visits. It is **off** while `COUNTER` in that file is empty.
+- `site/js/counter.js` is the visit counter, as in the game: one request to a GoatCounter address
+  (`COUNTER` in that file), no cookie, nothing about who visits, and no script of theirs loaded. It
+  counts a visit and a press on either PLAY button. Empty `COUNTER` turns it off.
 - `site/robots.txt` and `site/sitemap.xml` are for search engines.
 - `.github/workflows/deploy.yml` publishes `site/` to GitHub Pages on every push to `main`, the same
   way the game's repository does. A pull request only runs the check, it publishes nothing.

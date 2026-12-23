@@ -4,11 +4,11 @@
  * it holds a path, the page's title, where the visitor came from, the size of the screen and the
  * tags of a campaign (utm_source, utm_medium, utm_campaign, ref).
  *
- * It is off while COUNTER is empty. To turn it on, put the counter's address here:
- * 'https://<code>.goatcounter.com/count'.
+ * It counts nothing while COUNTER is empty, on a developer's own computer, or for a machine.
+ * The address is 'https://<code>.goatcounter.com/count'.
  */
 (function () {
-  var COUNTER = '';
+  var COUNTER = 'https://adorninho.goatcounter.com/count';
 
   var host = location.hostname;
   var real = host !== '' && host !== 'localhost' && !/^(\d+\.){3}\d+$/.test(host) && !/\.local$/.test(host);
