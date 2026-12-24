@@ -12,9 +12,9 @@
     { "name": "10-road-night", "level": "2-1", "at": 10.0 },
     { "name": "11-road-dawn", "level": "2-2", "at": 12.07 },
     { "name": "12-boss-lorry", "level": "2-3", "at": 43.83 },
-    { "name": "13-forest-toucan", "level": "3-1", "at": 12.6 },
-    { "name": "14-forest-mico", "level": "3-1", "at": 21.6 },
-    { "name": "15-forest-vine", "level": "3-1", "at": 27.43 },
+    { "name": "13-jungle-toucan", "level": "3-1", "at": 12.6 },
+    { "name": "14-jungle-mico", "level": "3-1", "at": 21.6 },
+    { "name": "15-jungle-vine", "level": "3-1", "at": 27.43 },
     { "name": "16-boss-jaguar", "level": "3-3", "at": 35.53 },
     { "name": "17-beach", "level": "4-1", "at": 10.9 },
     { "name": "18-beach-banner", "level": "4-1", "at": 22.4 },
@@ -26,7 +26,7 @@
   "clips": [
     { "name": "city", "level": "1-2", "from": 31.3, "to": 35.0 },
     { "name": "road", "level": "2-2", "from": 10.4, "to": 14.1 },
-    { "name": "forest", "level": "3-1", "from": 26.1, "to": 29.8 },
+    { "name": "jungle", "level": "3-1", "from": 26.1, "to": 29.8 },
     { "name": "beach", "level": "4-1", "from": 9.9, "to": 13.6 }
   ],
   "phone": [
