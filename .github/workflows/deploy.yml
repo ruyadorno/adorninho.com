@@ -18,8 +18,11 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       # The site is plain files: nothing to install and nothing to compile.
-      - name: Check that the page, the page for unknown addresses and the forward to the game are there
-        run: test -s site/index.html && test -s site/404.html && test -s site/fuga-de-adorninho/index.html
+      - name: Check that the page, the press kit's page, the page for unknown addresses and the forward to the game are there
+        run: test -s site/index.html && test -s site/404.html && test -s site/fuga-de-adorninho/index.html && test -s site/press/index.html
+      # The one thing that is put together here: the press kit's folder, packed into the file its page offers.
+      - name: Pack the press kit
+        run: sh tools/press/zip.sh
       - if: github.event_name != 'pull_request' && github.ref_name == 'main'
         uses: actions/configure-pages@v5
       - if: github.event_name != 'pull_request' && github.ref_name == 'main'
