@@ -4,11 +4,21 @@
  * it holds a path, the page's title, where the visitor came from, the size of the screen and the
  * tags of a campaign (utm_source, utm_medium, utm_campaign, ref).
  *
+ * The same account counts the game at ruyadorno.com, and the counter keeps no domain of its own.
+ * So a page is counted under its address with the domain in front ('adorninho.com/'), the way
+ * the counter's help has it for more than one site.
+ *
+ * A page that includes this file is counted when it opens. A page that only sometimes counts
+ * (404.html, which counts what it forwards to the game) includes it with data-visit="no" and
+ * calls adorninhoCounter.visit() itself.
+ *
  * It counts nothing while COUNTER is empty, on a developer's own computer, or for a machine.
  * The address is 'https://<code>.goatcounter.com/count'.
  */
 (function () {
   var COUNTER = 'https://adorninho.goatcounter.com/count';
+  var script = document.currentScript;
+  window.adorninhoCounter = { visit: function () {} };
 
   var host = location.hostname;
   var real = host !== '' && host !== 'localhost' && !/^(\d+\.){3}\d+$/.test(host) && !/\.local$/.test(host);
@@ -36,10 +46,15 @@
     return kept.toString();
   }
 
-  var visit = { p: location.pathname, t: document.title, s: [screen.width, screen.height, window.devicePixelRatio || 1].join(',') };
-  if (document.referrer) visit.r = document.referrer;
-  if (campaign()) visit.q = campaign();
-  send(visit);
+  function visit() {
+    var hit = { p: location.host + location.pathname, t: document.title, s: [screen.width, screen.height, window.devicePixelRatio || 1].join(',') };
+    if (document.referrer) hit.r = document.referrer;
+    if (campaign()) hit.q = campaign();
+    send(hit);
+  }
+
+  window.adorninhoCounter.visit = visit;
+  if (!script || script.getAttribute('data-visit') !== 'no') visit();
 
   // Which of the page's buttons sends people to the game: `play-top`, `play-beach`.
   document.addEventListener('click', function (event) {
