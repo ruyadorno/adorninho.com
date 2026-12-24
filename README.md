@@ -25,7 +25,10 @@ stickers are kept, and this page only links to it.
 - `site/js/counter.js` is the visit counter, as in the game: one request to a GoatCounter address
   (`COUNTER` in that file), no cookie, nothing about who visits, and no script of theirs loaded. It
   counts a visit and a press on anything with a `data-count` name: the PLAY buttons, and on the press
-  page the download of the kit. Empty `COUNTER` turns it off.
+  page the download of the kit. Empty `COUNTER` turns it off. The same account counts the game at
+  `ruyadorno.com`, and the counter keeps no domain of its own, so a page is counted under its address
+  with the domain in front (`adorninho.com/`, `adorninho.com/press/`). The forward to the game is
+  counted on its way through (`adorninho.com/fuga-de-adorninho/`), and the game counts its own arrival.
 - `site/robots.txt` and `site/sitemap.xml` are for search engines.
 - `.github/workflows/deploy.yml` publishes `site/` to GitHub Pages on every push to `main`, the same
   way the game's repository does. A pull request only runs the check, it publishes nothing.

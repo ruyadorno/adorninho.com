@@ -8,11 +8,14 @@
       GitHub Pages shows this page at every address the site does not have. Anything below
       /fuga-de-adorninho is the game's, so it goes to the same place at ruyadorno.com (a sticker's
       page, for one) with its ?tags and #mark. Addresses on this page start with a slash, because
-      it can be shown at any depth.
+      it can be shown at any depth. Only what is forwarded is counted, on its way through: an
+      address that leads nowhere is not a visit.
     -->
+    <script src="/js/counter.js" data-visit="no"></script>
     <script>
       (function () {
         var rest = /^\/fuga-de-adorninho(\/.*)?$/i.exec(location.pathname);
+        if (rest && window.adorninhoCounter) window.adorninhoCounter.visit();
         if (rest) location.replace('https://ruyadorno.com/fuga-de-adorninho' + (rest[1] || '/') + location.search + location.hash);
       })();
     </script>

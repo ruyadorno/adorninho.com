@@ -7,8 +7,10 @@
     <!--
       The game lives at ruyadorno.com, where its players' scores and stickers are kept. This address
       only sends people there, with whatever came after it: ?tags and #marks here, and the pages
-      below this one (a sticker's page, for one) in 404.html.
+      below this one (a sticker's page, for one) in 404.html. The visit is counted on its way
+      through, as adorninho.com/fuga-de-adorninho/: the game counts its own arrival at ruyadorno.com.
     -->
+    <script src="/js/counter.js"></script>
     <script>
       location.replace('https://ruyadorno.com/fuga-de-adorninho/' + location.search + location.hash);
     </script>
