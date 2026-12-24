@@ -62,6 +62,7 @@ its own: `screenshots/`, `clips/` (each as GIF and as video), `video/` (the trai
 shows. The page offers the whole folder as `adorninhos-escape-press-kit.zip`, which is not kept in the
 repository: the deploy packs it (`sh tools/press/zip.sh`, which also makes it for a look at the page
 locally). The size the page states for it is written by hand in `site/press/index.html`.
+The page's panel on where the game is set shows four of the kit's own screenshots.
 
 To make the kit again after the game changes (needs Playwright, ffmpeg and Python with Pillow):
 
