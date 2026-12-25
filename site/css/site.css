@@ -384,10 +384,10 @@ main {
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-.chunk.duck {
+.chunk.sprint {
   background: #3a7be0;
 }
-.chunk.sprint {
+.chunk.duck {
   background: var(--yellow);
   color: var(--ink);
 }
